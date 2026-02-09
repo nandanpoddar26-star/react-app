@@ -1,0 +1,11 @@
+  <li className="nav-item dropdown">
+              <Link className="nav-link dropdown-toggle" to="/" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Dropdown
+              </Link>
+              <ul className="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a className="dropdown-item" href="/">Aryan</a></li> 
+                <li><a className="dropdown-item" href="/">Another action</a></li>
+                <li><hr className="dropdown-divider"/></li>
+                <li><Link className="dropdown-item" to="/">Something else here</Link></li>
+              </ul>
+          </li>

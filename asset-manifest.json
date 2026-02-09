@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/texutes/static/css/main.1cdbf67e.css",
+    "main.js": "/texutes/static/js/main.a2d01e05.js",
+    "static/js/453.6f9815b2.chunk.js": "/texutes/static/js/453.6f9815b2.chunk.js",
+    "index.html": "/texutes/index.html",
+    "main.1cdbf67e.css.map": "/texutes/static/css/main.1cdbf67e.css.map",
+    "main.a2d01e05.js.map": "/texutes/static/js/main.a2d01e05.js.map",
+    "453.6f9815b2.chunk.js.map": "/texutes/static/js/453.6f9815b2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1cdbf67e.css",
+    "static/js/main.a2d01e05.js"
+  ]
+}
